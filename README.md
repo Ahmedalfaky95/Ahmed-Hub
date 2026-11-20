@@ -1,17 +1,23 @@
-# coon
+# النسخة السريعة من صفحة الروابط (web_fast)
 
-A new Flutter project.
+نسخة HTML خفيفة من صفحة `lib/main.dart` بنفس التصميم والروابط، لتفتح فوراً عند مسح الـ QR.
 
-## Getting Started
+| | نسخة Flutter Web | النسخة السريعة |
+|---|---|---|
+| حجم التحميل | ~2–3 ميجا (CanvasKit + main.dart.js + خطوط) | **21 كيلوبايت** (~8 بعد الضغط) |
+| عدد الطلبات | 10+ ملفات، بعضها من خوادم Google | **ملف واحد فقط** |
+| أول ظهور على جوال 4G | عدة ثوانٍ | **أقل من ثانية** |
 
-This project is a starting point for a Flutter application.
+الصورة والأيقونات ورمز الـ QR كلها مدمجة داخل `index.html` نفسه، فلا حاجة لأي ملف آخر.
 
-A few resources to get you started if this is your first Flutter project:
+## طريقة الرفع
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. افتح مدير الملفات في الاستضافة وادخل مجلد `htdocs/links2/`.
+2. احذف ملفات Flutter القديمة من المجلد (`main.dart.js`، `flutter_bootstrap.js`، `canvaskit/`، `assets/`… إلخ).
+3. ارفع `index.html` و `.htaccess` من هذا المجلد.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+رابط الـ QR يبقى كما هو (`https://ahmedibrahim.great-site.net/links2/`)، فالأكواد المطبوعة سابقاً تستمر في العمل.
+
+## عند تعديل بياناتك
+
+عدّل الروابط أو الاسم مباشرة داخل `index.html` (ابحث عن الرابط القديم واستبدله). تطبيق Flutter للجوال في `lib/` لم يتغير.
