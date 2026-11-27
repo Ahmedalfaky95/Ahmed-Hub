@@ -1,23 +1,40 @@
-# النسخة السريعة من صفحة الروابط (web_fast)
+# Ahmed Hub — Personal Links via QR Code
 
-نسخة HTML خفيفة من صفحة `lib/main.dart` بنفس التصميم والروابط، لتفتح فوراً عند مسح الـ QR.
+**Ahmed Hub** is a small Flutter app that works as a personal digital business card. Instead of handing out several links, you share one QR code: whoever scans it lands on a single clean page with all the ways to reach me and see my work.
 
-| | نسخة Flutter Web | النسخة السريعة |
-|---|---|---|
-| حجم التحميل | ~2–3 ميجا (CanvasKit + main.dart.js + خطوط) | **21 كيلوبايت** (~8 بعد الضغط) |
-| عدد الطلبات | 10+ ملفات، بعضها من خوادم Google | **ملف واحد فقط** |
-| أول ظهور على جوال 4G | عدة ثوانٍ | **أقل من ثانية** |
+🔗 **Live page:** [ahmedibrahim.great-site.net/links2](https://ahmedibrahim.great-site.net/links2/)
 
-الصورة والأيقونات ورمز الـ QR كلها مدمجة داخل `index.html` نفسه، فلا حاجة لأي ملف آخر.
+🌐 **Main website:** [ahmedibrahim.great-site.net](https://ahmedibrahim.great-site.net/)
 
-## طريقة الرفع
+## What it does
 
-1. افتح مدير الملفات في الاستضافة وادخل مجلد `htdocs/links2/`.
-2. احذف ملفات Flutter القديمة من المجلد (`main.dart.js`، `flutter_bootstrap.js`، `canvaskit/`، `assets/`… إلخ).
-3. ارفع `index.html` و `.htaccess` من هذا المجلد.
+- Shows a profile card: photo, name and job title.
+- One-tap buttons that open:
+  - My main website
+  - Telegram
+  - GitHub (my projects)
+  - LinkedIn
+  - WhatsApp chat
+  - A direct phone call
+- **Show My QR Code** generates a QR code of the page link, ready to be scanned from another phone or printed on a card.
+- Works as a mobile app (Android / iOS) and as a web page, from the same code.
 
-رابط الـ QR يبقى كما هو (`https://ahmedibrahim.great-site.net/links2/`)، فالأكواد المطبوعة سابقاً تستمر في العمل.
+## Built with
 
-## عند تعديل بياناتك
+- [Flutter](https://flutter.dev) (Material 3)
+- [`url_launcher`](https://pub.dev/packages/url_launcher) to open links, WhatsApp and phone calls
+- [`qr_flutter`](https://pub.dev/packages/qr_flutter) to generate the QR code
 
-عدّل الروابط أو الاسم مباشرة داخل `index.html` (ابحث عن الرابط القديم واستبدله). تطبيق Flutter للجوال في `lib/` لم يتغير.
+## Run it
+
+```bash
+flutter pub get
+flutter run            # mobile
+flutter run -d chrome  # web
+```
+
+To use it for yourself, change the name, title and links at the top of `ProfileScreen` in `lib/main.dart`, and replace the photo in `images/`.
+
+---
+
+**بالعربية:** تطبيق Flutter يعمل كبطاقة تعريف رقمية. بدل مشاركة عدة روابط، تشارك رمز QR واحد، ومن يمسحه يفتح صفحة واحدة فيها موقعي وتيليجرام وGitHub وLinkedIn وواتساب والاتصال المباشر. يعمل كتطبيق جوال وكصفحة ويب من نفس الكود.
