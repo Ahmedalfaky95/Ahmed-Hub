@@ -2,7 +2,7 @@
 
 **Ahmed Hub** is a small Flutter app that works as a personal digital business card. Instead of handing out several links, you share one QR code: whoever scans it lands on a single clean page with all the ways to reach me and see my work.
 
-🔗 **Live page:** [ahmedibrahim.great-site.net/links2](https://ahmedibrahim.great-site.net/links2/)
+🔗 **Live page:** [ahmedalfaky95.github.io/Ahmed-Hub](https://ahmedalfaky95.github.io/Ahmed-Hub/)
 
 🌐 **Main website:** [ahmedibrahim.great-site.net](https://ahmedibrahim.great-site.net/)
 
