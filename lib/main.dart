@@ -37,7 +37,7 @@ class ProfileScreen extends StatelessWidget {
   final String telegramUrl = "https://t.me/Ahmed_alfaky95"; // رابط التيليجرام
   final String linkedinUrl = "https://www.linkedin.com/in/ahmedalfaky95/";
   final String githubUrl = "https://github.com/Ahmedalfaky95";
-  final String currentHubUrl = "ahmedalfaky95.github.io/Ahmed-Hub"; // رابط الصفحة الحالية للـ QR
+  final String currentHubUrl ="https://ahmedalfaky95.github.io/Ahmed-Hub/"; // رابط الصفحة الحالية للـ QR
 
   // دالة فتح الروابط الخارجية
   Future<void> _launchURL(String url) async {
